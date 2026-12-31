@@ -120,3 +120,19 @@ sequenceDiagram
 
     Main-->>User: Display goodbye message
 ```
+
+## Node.js application
+
+The modernized application is in `src/accounting/index.js`. It retains the same menu and in-session balance behavior while representing money as integer cents.
+
+Run it from the application directory:
+
+```sh
+cd src/accounting
+npm install
+npm start
+```
+
+In VS Code, select **Run Student Accounting App** from the Run and Debug view to launch it in the integrated terminal.
+
+Run the automated business-logic tests from the same directory with `npm test`.
